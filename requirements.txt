@@ -1,0 +1,5 @@
+# On the Pi, install these with apt instead (see scripts/install.sh).
+# For development on a desktop/laptop:
+numpy>=1.24
+opencv-python>=4.8
+pytest>=7

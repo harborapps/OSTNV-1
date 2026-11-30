@@ -1,0 +1,16 @@
+[Unit]
+Description=OSTNV-1 thermal viewer
+After=multi-user.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/ostnv
+ExecStart=/usr/bin/python3 -m ostnv
+Restart=always
+RestartSec=2
+# Runs as root so it can write /dev/fb0 and do a clean shutdown from the power button.
+User=root
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=multi-user.target
