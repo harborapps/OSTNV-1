@@ -48,7 +48,7 @@
 2. Boot, SSH in, then:
    ```bash
    sudo apt install -y git
-   git clone https://github.com/jbecher728/OSTNV-1.git
+   git clone https://github.com/harborapps/OSTNV-1.git
    cd OSTNV-1
    sudo ./scripts/install.sh
    sudo reboot
