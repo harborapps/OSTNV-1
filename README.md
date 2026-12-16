@@ -49,4 +49,5 @@ ostnv/controls.py  GPIO buttons + keyboard
 ostnv/__main__.py  entry point and CLI flags
 scripts/install.sh Pi installer (packages, service, console hiding)
 systemd/           boot service
+cad/               printable housing (text-to-cad model, STL/STEP)
 ```
