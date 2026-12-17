@@ -15,7 +15,7 @@
 | 1S charge + 5 V boost module, ≥2 A out, USB-C charging | e.g. IP5306-style "18650 power bank" board | ~$5–8 |
 | Latching power switch | Between the boost module and the 5 V rail | ~$2 |
 | 3× momentary push buttons | Mode, zoom, power | ~$3 |
-| 3D-printed housing with light hood | Filament | ~$10 |
+| 3D-printed housing with light hood | Filament; model and STLs in [cad/](../cad/README.md). Measure your parts first | ~$10 |
 | *Optional:* VR headset shell | Turns the 4" screen into goggles | ~$15 |
 
 **Total, not counting the TC001: about $110–140.**
@@ -72,6 +72,6 @@
 
 ## Next steps
 
-- Housing design (handheld with hood first, then VR-shell goggle version)
+- Housing: handheld with hood v0 is in [cad/](../cad/README.md); next, screen clips and internal mounts, then the VR-shell goggle version
 - Battery level on screen
 - Optional fusion with an IMX462 low-light camera + 850 nm IR illuminator
